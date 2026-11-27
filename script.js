@@ -3,7 +3,7 @@ function checkGrade() {
 
   let result = document.querySelector("#result");
 
-  if (score < 0 || score > 100) {
+  if (score < 0 || score > 100 || score == " ") {
     result.textContent = "Enter a valid score 😒";
     result.style.color = "red";
   } else if (score >= 70) {
